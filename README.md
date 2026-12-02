@@ -1,4 +1,4 @@
-🌱 Farm2Prep – Fresh, Clean & Ready to Cook
+ Farm2Prep – Fresh, Clean & Ready to Cook
 
 Farm2Prep is a fresh-cut vegetable ordering website based in Bhilai, Chhattisgarh, India. It aims to make everyday cooking easier by providing fresh, cleaned, peeled, and customized vegetables.
 
